@@ -1,0 +1,6 @@
+{
+  "name": "TURFZONE - Single Turf Booking Platform",
+  "description": "Production-ready single-turf booking platform for Cricket & Football with live slot availability, dynamic pricing, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
